@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-10-03T03:20:31.285Z",
+  "updated_at": "2026-12-07T14:31:44.078Z",
   "quarters": [
     {
       "year": 2026,
       "quarter": 4,
       "file": "2026_q4.json",
       "label": "Q4 2026 (Oct – Dec)",
-      "count": 4
+      "count": 9
     },
     {
       "year": 2026,
       "quarter": 3,
       "file": "2026_q3.json",
       "label": "Q3 2026 (Jul – Sep)",
-      "count": 55
+      "count": 263
     },
     {
       "year": 2026,
       "quarter": 2,
       "file": "2026_q2.json",
       "label": "Q2 2026 (Apr – Jun)",
-      "count": 1
+      "count": 99
     }
   ]
 }
